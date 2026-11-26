@@ -1,0 +1,8 @@
+{
+  "versionCode": 100,
+  "versionName": "1.6.44",
+  "url": "https://blacklistintroboys.com/app/introboys.apk",
+  "sha256": "662abd58c1d11dd22a20372dd35c3aded0e806d51fb6fd30a630d77f1b9da180",
+  "size": 46584382,
+  "notes": "Move pad held and dragged without lifting. Loot only after a kill (every 400 ms). Auto hunt bubble. No HP presses. No camera test after the teleport. Better HP bar reading."
+}
